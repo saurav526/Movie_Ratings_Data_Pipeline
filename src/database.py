@@ -229,7 +229,7 @@ def execute_custom_sql(sql_query: str) -> pd.DataFrame:
             raise ValueError(f"Operation '{word.strip()}' is disabled in read-only mode.")
     return _fetch_df(cleaned)
 
-
+# Prebuilt SQL queries for the SQL Workbench tab, with descriptive titles and multi-line SQL strings.
 PREBUILT_SQL_QUERIES = {
     "1. Top 15 Highest Weighted Movies (PostgreSQL Multi-Table Query)": """SELECT 
     m.movie_id,
