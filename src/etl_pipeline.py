@@ -55,7 +55,7 @@ def create_postgres_database():
     cur.close()
     conn.close()
 
-
+# it is important to normalize movie titles to ensure consistency and avoid duplicates in the dataset. This function takes a movie title as input and returns a normalized version of the title. It handles various cases such as capitalization, whitespace, punctuation, and special cases like "WALL-E" and Roman numerals. If the input title is missing (NaN), it returns "Unknown Title".
 def normalize_title(t: str) -> str:
     if pd.isna(t):
         return "Unknown Title"
