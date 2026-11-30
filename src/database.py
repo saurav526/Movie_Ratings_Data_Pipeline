@@ -67,6 +67,7 @@ def _fetch_df(sql: str, params=None) -> pd.DataFrame:
     finally:
         conn.close()
 
+# this function is used to get the audit log of the ETL pipeline, which is stored in a JSON file in the processed data directory. If the audit log does not exist, it runs the ETL pipeline to generate it.
 
 def get_pipeline_audit() -> dict:
     ensure_database()
