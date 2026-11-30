@@ -110,7 +110,7 @@ def get_filter_bounds() -> dict:
         "certificates": certs_df["content_rating"].tolist(),
     }
 
-
+# this function is used to query the movies table with various filters, such as genres, year range, minimum rating, minimum popularity, minimum votes, languages, certificates, and search query. It returns a DataFrame with the filtered movies.
 def query_filtered_movies(
     genres: list = None,
     year_range: tuple = (1950, 2025),
