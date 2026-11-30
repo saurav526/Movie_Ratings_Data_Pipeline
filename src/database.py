@@ -77,7 +77,7 @@ def get_pipeline_audit() -> dict:
     with open(audit_path, "r", encoding="utf-8") as f:
         return json.load(f)
 
-
+# this function is used to get the filter bounds for the movie data, which includes the distinct genres, languages, and content ratings, as well as the minimum and maximum values for release year, weighted score, popularity index, and rating count. It returns a dictionary with these values.
 def get_filter_bounds() -> dict:
     genres_df = _fetch_df("SELECT DISTINCT genre FROM movie_genres ORDER BY genre;")
     bounds_df = _fetch_df("""
