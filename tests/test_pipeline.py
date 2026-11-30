@@ -75,3 +75,5 @@ class TestMovieRatingsPipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+# it just runs the test suite when executed directly, providing detailed output for each test case.
