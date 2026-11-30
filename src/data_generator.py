@@ -15,6 +15,8 @@ import numpy as np
 import pandas as pd
 from datetime import datetime, timedelta
 # seed represent 42 = which means the answer to life, the universe, and everything in Douglas Adams' "The Hitchhiker's Guide to the Galaxy"
+# specifically, it is a reference to the book's joke that the answer to the ultimate question of life, the universe, and everything is 42, but the actual question is unknown.
+# seed is used to ensure that the random number generation is reproducible, meaning that every time the code is run with the same seed, it will produce the same sequence of random numbers. This is important for testing and debugging purposes, as it allows developers to consistently reproduce results and identify issues in their code.
 SEED = 42
 random.seed(SEED)
 np.random.seed(SEED)
