@@ -78,7 +78,7 @@ def normalize_title(t: str) -> str:
                 result.append(w.capitalize())
     return " ".join(result)
 
-
+# This function runs the entire ETL pipeline, which includes extracting raw movie and rating data, transforming it by cleaning, deduplicating, imputing missing values, and aggregating ratings, and finally loading the processed data into a PostgreSQL database. It also generates an audit log with statistics about the ETL process.
 def run_etl_pipeline() -> dict:
     """Executes the full extract-transform-load pipeline into PostgreSQL and returns audit statistics."""
     os.makedirs(PROCESSED_DIR, exist_ok=True)
