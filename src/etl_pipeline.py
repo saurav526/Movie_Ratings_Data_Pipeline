@@ -36,7 +36,7 @@ PG_CONFIG = {
     "password": os.environ.get("PG_PASSWORD", "3748"),
 }
 
-
+# connect to the default "postgres" database to create the target database if it doesn't exist
 def create_postgres_database():
     """Creates the PostgreSQL database `movie_ratings_db` if it does not already exist."""
     conn = psycopg2.connect(
