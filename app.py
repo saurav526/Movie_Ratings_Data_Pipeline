@@ -409,7 +409,7 @@ df_ratings_filtered = query_ratings_for_movies(filtered_movie_ids)
 st.markdown(
     """
     <div class="hero-banner">
-        <div class="hero-badge">PROJECT #7 • MOVIE RATINGS DATA PIPELINE & SQL ANALYTICS</div>
+        <div class="hero-badge">PROJECT • MOVIE RATINGS DATA PIPELINE & SQL ANALYTICS</div>
         <h1 class="hero-title">CinePulse: Audience Preference & Ratings Intelligence</h1>
         <p class="hero-subtitle">
                 Streamlit dashboard for exploring movie ratings, audience preferences, and box office performance.
