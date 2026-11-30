@@ -273,7 +273,7 @@ def run_etl_pipeline() -> dict:
         password=PG_CONFIG["password"],
     )
     cursor = conn.cursor()
-
+# Load into PostgreSQL Relational Warehouse ---
     cursor.execute("""
         DROP TABLE IF EXISTS movie_genres CASCADE;
         DROP TABLE IF EXISTS ratings CASCADE;
