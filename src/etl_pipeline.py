@@ -4,8 +4,8 @@ Combines raw_movie_details.csv and raw_movie_ratings.csv:
 1. Cleans and normalizes movie titles (casing, whitespace, punctuation).
 2. Deduplicates duplicate movie titles while preserving a mapping from duplicate movie_ids
    to the canonical movie_id so no audience ratings are lost during joins!
-3. Coalesces and imputes missing values (budget, box office, runtime, director, genres, content rating).
-4. Cleans ratings dataset: remaps duplicate movie_ids, removes null/out-of-bounds ratings,
+3.o Coalesces and imputes missing values (budget, box office, runtime, director, genres, content rating).
+4. Cleans ratings dataset: remaps duplicate movie_ids, removes null/out-f-bounds ratings,
    deduplicates repeat (user_id, movie_id) ratings, and filters out orphan movie_ids.
 5. Computes IMDB-style Bayesian Weighted Ratings (WR) & Audience Popularity Indices.
 6. Loads normalized tables into a PostgreSQL Database (`movie_ratings_db`) via psycopg2 & SQLAlchemy:
@@ -33,7 +33,7 @@ PG_CONFIG = {
     "port": int(os.environ.get("PG_PORT", 5432)),
     "database": os.environ.get("PG_DATABASE", "movie_ratings_db"),
     "user": os.environ.get("PG_USER", "postgres"),
-    "password": os.environ.get("PG_PASSWORD", "3748"),
+    "password": os.environ.get("PG_PASSWORD", 3748),
 }
 
 # connect to the default "postgres" database to create the target database if it doesn't exist
